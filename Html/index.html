@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SkillifyDev Sidebar</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+<link rel="stylesheet" href="/Css/style.css">
+</head>
+<body>
+
+<div class="scene" id="scene">
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+  <div class="orb orb3"></div>
+
+  <!-- ── ICON RAIL ── -->
+  <div class="rail glass" id="rail">
+    <div class="rail-shimmer"></div>
+    <div class="cglow" id="rg"></div>
+
+    <div class="brand">
+     <img src="/IMG/IMG_6335.PNG" alt="SkillifyDev logo">
+    </div>
+
+    <div class="rb act" data-i="0" style="--ic:#a78bfa;--rgb:167,139,250" aria-label="خانه">
+      <div class="aura"></div><div class="rhover"></div>
+      <i class="ti ti-home" aria-hidden="true"></i>
+      <div class="tip">خانه</div>
+    </div>
+    <div class="rb" data-i="1" style="--ic:#60a5fa;--rgb:96,165,250" aria-label="پروژه‌ها">
+      <div class="aura"></div><div class="rhover"></div>
+      <i class="ti ti-briefcase" aria-hidden="true"></i>
+      <div class="tip">پروژه‌ها</div>
+    </div>
+    <div class="rb" data-i="2" style="--ic:#34d399;--rgb:52,211,153" aria-label="پیام‌ها">
+      <div class="aura"></div><div class="rhover"></div>
+      <i class="ti ti-message-circle" aria-hidden="true"></i>
+      <div class="tip">پیام‌ها</div>
+    </div>
+    <div class="rb" data-i="3" style="--ic:#fbbf24;--rgb:251,191,36" aria-label="تقویم">
+      <div class="aura"></div><div class="rhover"></div>
+      <i class="ti ti-calendar" aria-hidden="true"></i>
+      <div class="tip">تقویم</div>
+    </div>
+    <div class="rb" data-i="4" style="--ic:#f97316;--rgb:249,115,22" aria-label="آرشیو">
+      <div class="aura"></div><div class="rhover"></div>
+      <i class="ti ti-folder" aria-hidden="true"></i>
+      <div class="tip">آرشیو</div>
+    </div>
+    <div class="rb" data-i="5" style="--ic:#ec4899;--rgb:236,72,153" aria-label="آنالیتیکس">
+      <div class="aura"></div><div class="rhover"></div>
+      <i class="ti ti-chart-bar" aria-hidden="true"></i>
+      <div class="tip">آنالیتیکس</div>
+    </div>
+    <div class="spacer"></div>
+    <div class="rdiv"></div>
+    <div class="rb" data-i="6" style="--ic:#22d3ee;--rgb:34,211,238" aria-label="حساب">
+      <div class="aura"></div><div class="rhover"></div>
+      <i class="ti ti-user-circle" aria-hidden="true"></i>
+      <div class="tip">حساب</div>
+    </div>
+    <div class="rb" data-i="7" style="--ic:#a3e635;--rgb:163,230,53" aria-label="تنظیمات">
+      <div class="aura"></div><div class="rhover"></div>
+      <i class="ti ti-settings" aria-hidden="true"></i>
+      <div class="tip">تنظیمات</div>
+    </div>
+  </div>
+
+  <!-- ── FLYOUT ── -->
+  <div class="flyout glass" id="flyout">
+    <div class="fglow" id="fg"></div>
+    <div class="fbrand">
+      <div class="logo">
+      <img src="/IMG/IMG_6335.PNG" alt="SkillifyDev logo">
+      </div>
+        <span class="name">SkillifyDev</span>
+    </div>
+
+    <div class="fi act" data-i="0" style="--ic:#a78bfa;--rgb:167,139,250">
+      <div class="ibg"></div><i class="ti ti-home" aria-hidden="true"></i><span class="lbl">خانه</span>
+    </div>
+    <div class="fi" data-i="1" style="--ic:#60a5fa;--rgb:96,165,250">
+      <div class="ibg"></div><i class="ti ti-briefcase" aria-hidden="true"></i><span class="lbl">پروژه‌ها</span>
+    </div>
+    <div class="fsep"></div>
+    <div class="fi" data-i="2" style="--ic:#34d399;--rgb:52,211,153">
+      <div class="ibg"></div><i class="ti ti-message-circle" aria-hidden="true"></i><span class="lbl">پیام‌ها</span><span class="bdg">3</span>
+    </div>
+    <div class="fi" data-i="3" style="--ic:#fbbf24;--rgb:251,191,36">
+      <div class="ibg"></div><i class="ti ti-calendar" aria-hidden="true"></i><span class="lbl">تقویم</span>
+    </div>
+    <div class="fi" data-i="4" style="--ic:#f97316;--rgb:249,115,22">
+      <div class="ibg"></div><i class="ti ti-folder" aria-hidden="true"></i><span class="lbl">آرشیو</span>
+    </div>
+    <div class="fi" data-i="5" style="--ic:#ec4899;--rgb:236,72,153">
+      <div class="ibg"></div><i class="ti ti-chart-bar" aria-hidden="true"></i><span class="lbl">آنالیتیکس</span>
+    </div>
+    <div class="fsep"></div>
+    <div class="fi" data-i="6" style="--ic:#22d3ee;--rgb:34,211,238">
+      <div class="ibg"></div><i class="ti ti-user-circle" aria-hidden="true"></i><span class="lbl">حساب</span>
+    </div>
+    <div class="fi" data-i="7" style="--ic:#a3e635;--rgb:163,230,53">
+      <div class="ibg"></div><i class="ti ti-settings" aria-hidden="true"></i><span class="lbl">تنظیمات</span>
+    </div>
+  </div>
+
+  <!-- ── MAIN ── -->
+  <div class="main">
+    <div class="pg-title">
+      <i class="ti ti-home" id="ptIcon" style="color:#a78bfa;text-shadow:0 0 10px #a78bfa" aria-hidden="true"></i>
+      <span id="ptLabel">خانه</span>
+    </div>
+    <div class="content-block"><p>محتوای صفحه اینجاست</p></div>
+  </div>
+
+  <!-- ── MOBILE BOTTOM BAR ── -->
+  <div class="bottombar glass" id="bb">
+    <button class="bb-item act" data-i="0" style="--ic:#a78bfa;--rgb:167,139,250" aria-label="خانه">
+      <div class="bbaura"></div><div class="bbhover"></div>
+      <i class="ti ti-home" aria-hidden="true"></i>
+      <span class="bblbl">خانه</span>
+    </button>
+    <button class="bb-item" data-i="1" style="--ic:#60a5fa;--rgb:96,165,250" aria-label="پروژه‌ها">
+      <div class="bbaura"></div><div class="bbhover"></div>
+      <i class="ti ti-briefcase" aria-hidden="true"></i>
+      <span class="bblbl">پروژه‌ها</span>
+    </button>
+    <button class="bb-item" data-i="2" style="--ic:#34d399;--rgb:52,211,153" aria-label="پیام‌ها">
+      <div class="bbaura"></div><div class="bbhover"></div>
+      <i class="ti ti-message-circle" aria-hidden="true"></i>
+      <span class="bblbl">پیام‌ها</span>
+    </button>
+    <button class="bb-item" data-i="3" style="--ic:#fbbf24;--rgb:251,191,36" aria-label="تقویم">
+      <div class="bbaura"></div><div class="bbhover"></div>
+      <i class="ti ti-calendar" aria-hidden="true"></i>
+      <span class="bblbl">تقویم</span>
+    </button>
+    <button class="bb-item" data-i="4" style="--ic:#f97316;--rgb:249,115,22" aria-label="آرشیو">
+      <div class="bbaura"></div><div class="bbhover"></div>
+      <i class="ti ti-folder" aria-hidden="true"></i>
+      <span class="bblbl">آرشیو</span>
+    </button>
+    <button class="bb-item" data-i="5" style="--ic:#ec4899;--rgb:236,72,153" aria-label="آنالیتیکس">
+      <div class="bbaura"></div><div class="bbhover"></div>
+      <i class="ti ti-chart-bar" aria-hidden="true"></i>
+      <span class="bblbl">آنالیتیکس</span>
+    </button>
+    <button class="bb-item" data-i="6" style="--ic:#22d3ee;--rgb:34,211,238" aria-label="حساب">
+      <div class="bbaura"></div><div class="bbhover"></div>
+      <i class="ti ti-user-circle" aria-hidden="true"></i>
+      <span class="bblbl">حساب</span>
+    </button>
+    <button class="bb-item" data-i="7" style="--ic:#a3e635;--rgb:163,230,53" aria-label="تنظیمات">
+      <div class="bbaura"></div><div class="bbhover"></div>
+      <i class="ti ti-settings" aria-hidden="true"></i>
+      <span class="bblbl">تنظیمات</span>
+    </button>
+  </div>
+</div>
+<script src="/JS/script.js"></script>
+</body>
+</html>
+
